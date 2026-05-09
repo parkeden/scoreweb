@@ -1,0 +1,115 @@
+{
+  "site": "https://s-core.co.kr/",
+  "crawled_at": "2026-05-09",
+  "languages": ["ko", "en"],
+  "tree": {
+    "ko": {
+      "home": { "url": "https://s-core.co.kr/", "file": "kr/_home.md" },
+      "company": {
+        "_self": { "url": "https://s-core.co.kr/company/", "note": "허브 페이지(콘텐츠 없음)" },
+        "s-core": { "url": "https://s-core.co.kr/company/s-core/", "file": "kr/company/s-core.md" },
+        "ceo": { "url": "https://s-core.co.kr/company/ceo/", "file": "kr/company/ceo.md" },
+        "history": { "url": "https://s-core.co.kr/company/history/", "file": "kr/company/history.md" },
+        "contact-us": { "url": "https://s-core.co.kr/company/contact-us/", "file": "kr/company/contact-us.md" },
+        "leadership": {
+          "management-consulting": { "url": "https://s-core.co.kr/company/leadership/management-consulting/", "file": "kr/company/leadership/management-consulting.md" },
+          "sw-technology-service": { "url": "https://s-core.co.kr/company/leadership/sw-technology-service/", "file": "kr/company/leadership/sw-technology-service.md" },
+          "open-source-sw": { "url": "https://s-core.co.kr/company/leadership/오픈소스-소프트웨어-서비스/", "file": "kr/company/leadership/open-source-sw.md" },
+          "strategic-marketing": { "url": "https://s-core.co.kr/company/leadership/전략마케팅/", "file": "kr/company/leadership/strategic-marketing.md" }
+        }
+      },
+      "management-consulting": {
+        "data-consulting": {
+          "_index": { "url": "https://s-core.co.kr/management-consulting/데이터-컨설팅_2026/", "file": "kr/management-consulting/data-consulting/_index.md" },
+          "standard-information": { "url": "https://s-core.co.kr/management-consulting/data-consulting/기준정보-체계_2026/", "file": "kr/management-consulting/data-consulting/standard-information.md" },
+          "data-based-innovation": { "url": "https://s-core.co.kr/management-consulting/data-consulting/데이터-기반-혁신_2026/", "file": "kr/management-consulting/data-consulting/data-based-innovation.md" },
+          "data-governance": { "url": "https://s-core.co.kr/management-consulting/data-consulting/데이터-거버넌스_2026/", "file": "kr/management-consulting/data-consulting/data-governance.md" }
+        },
+        "digital-process-optimization": {
+          "_index": { "url": "https://s-core.co.kr/management-consulting/digital-process-optimization/", "file": "kr/management-consulting/digital-process-optimization/_index.md" },
+          "intelligent-finance": { "url": "https://s-core.co.kr/management-consulting/data-consulting/intelligent-finance/", "file": "kr/management-consulting/digital-process-optimization/intelligent-finance.md" },
+          "smart-factory-transformation": { "url": "https://s-core.co.kr/management-consulting/data-consulting/smart-factory-transformation/", "file": "kr/management-consulting/digital-process-optimization/smart-factory-transformation.md" }
+        },
+        "digital-marketing-consulting": {
+          "_index": { "url": "https://s-core.co.kr/management-consulting/digital-marketing-consulting/", "file": "kr/management-consulting/digital-marketing-consulting/_index.md" },
+          "customer-experience": { "url": "https://s-core.co.kr/management-consulting/digital-marketing-consulting/customer-experience/", "file": "kr/management-consulting/digital-marketing-consulting/customer-experience.md" },
+          "consumer-insights-with-ai": { "url": "https://s-core.co.kr/management-consulting/digital-marketing-consulting/consumer-insights-with-ai/", "file": "kr/management-consulting/digital-marketing-consulting/consumer-insights-with-ai.md" },
+          "direct-to-customer-solution": { "url": "https://s-core.co.kr/management-consulting/digital-marketing-consulting/direct-to-customer-solution/", "file": "kr/management-consulting/digital-marketing-consulting/direct-to-customer-solution.md" },
+          "integrated-digital-campaign": { "url": "https://s-core.co.kr/management-consulting/digital-marketing-consulting/integrated-digital-campaign/", "file": "kr/management-consulting/digital-marketing-consulting/integrated-digital-campaign.md" }
+        },
+        "generative-ai-platform": {
+          "_index": { "url": "https://s-core.co.kr/management-consulting/generative-ai-플랫폼/", "file": "kr/management-consulting/generative-ai-platform/_index.md" },
+          "ai-ready-data-platform": { "url": "https://s-core.co.kr/management-consulting/generative-ai-플랫폼/ai-ready-데이터-플랫폼/", "file": "kr/management-consulting/generative-ai-platform/ai-ready-data-platform.md" },
+          "ai-powered-devops": { "url": "https://s-core.co.kr/management-consulting/generative-ai-플랫폼/ai-powered-devops_2026/", "file": "kr/management-consulting/generative-ai-platform/ai-powered-devops.md" }
+        }
+      },
+      "sw-technology-service": {
+        "ai-transformation-consulting": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/ai-transformation-컨설팅/", "file": "kr/sw-technology-service/ai-transformation-consulting/_index.md" },
+          "ax-capability-strategy": { "url": "https://s-core.co.kr/sw-technology-service/ai-transformation-컨설팅/ax-역량-진단-및-전략-수립/", "file": "kr/sw-technology-service/ai-transformation-consulting/ax-capability-strategy.md" },
+          "ai-governance-operating-model": { "url": "https://s-core.co.kr/sw-technology-service/ai-transformation-컨설팅/ai-거버넌스-및-운영모델-혁신/", "file": "kr/sw-technology-service/ai-transformation-consulting/ai-governance-operating-model.md" },
+          "vertical-agent-solution": { "url": "https://s-core.co.kr/sw-technology-service/ai-transformation-컨설팅/vertical-agent-solution-구축-지원/", "file": "kr/sw-technology-service/ai-transformation-consulting/vertical-agent-solution.md" }
+        },
+        "cloud-platform": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/클라우드-플랫폼_2026/", "file": "kr/sw-technology-service/cloud-platform/_index.md" },
+          "cloud-management-platform": { "url": "https://s-core.co.kr/sw-technology-service/cloud-platform/클라우드-매니지먼트cloud-management-플랫폼_2026/", "file": "kr/sw-technology-service/cloud-platform/cloud-management-platform.md" },
+          "on-premise-cloud": { "url": "https://s-core.co.kr/sw-technology-service/cloud-platform/on-premise-cloud-구축/", "file": "kr/sw-technology-service/cloud-platform/on-premise-cloud.md" }
+        },
+        "data-platform": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/데이터-플랫폼/", "file": "kr/sw-technology-service/data-platform/_index.md" },
+          "mydata-platform": { "url": "https://s-core.co.kr/sw-technology-service/enterprise-solutions/마이데이터-플랫폼_2026/", "file": "kr/sw-technology-service/data-platform/mydata-platform.md" },
+          "large-mail-processing": { "url": "https://s-core.co.kr/sw-technology-service/enterprise-solutions/대용량-메일-데이터-처리-시스템/", "file": "kr/sw-technology-service/data-platform/large-mail-processing.md" }
+        },
+        "dev-platform": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/개발-플랫폼/", "file": "kr/sw-technology-service/dev-platform/_index.md" },
+          "internal-developer-platform": { "url": "https://s-core.co.kr/sw-technology-service/enterprise-solutions/기업내-개발-플랫폼-구축/", "file": "kr/sw-technology-service/dev-platform/internal-developer-platform.md" },
+          "web-editor-cafenote": { "url": "https://s-core.co.kr/sw-technology-service/enterprise-solutions/웹에디터-솔루션_2026/", "file": "kr/sw-technology-service/dev-platform/web-editor-cafenote.md" },
+          "deepscan-js-quality": { "url": "https://s-core.co.kr/sw-technology-service/data-consulting/js-코드-품질-분석-솔루션_2026/", "file": "kr/sw-technology-service/dev-platform/deepscan-js-quality.md" }
+        },
+        "open-source-offering": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-오퍼링/", "file": "kr/sw-technology-service/open-source-offering/_index.md" },
+          "os": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/os-operating-system_2026/", "file": "kr/sw-technology-service/open-source-offering/os.md" },
+          "dbms": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/dbms_2026/", "file": "kr/sw-technology-service/open-source-offering/dbms.md" },
+          "middleware": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/middleware/", "file": "kr/sw-technology-service/open-source-offering/middleware.md" },
+          "cloud": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/cloud_oss/", "file": "kr/sw-technology-service/open-source-offering/cloud.md" },
+          "ai": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/ai_oss/", "file": "kr/sw-technology-service/open-source-offering/ai.md" },
+          "governance": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-sw/governance/", "file": "kr/sw-technology-service/open-source-offering/governance.md" }
+        },
+        "open-source-pro-service": {
+          "_index": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/", "file": "kr/sw-technology-service/open-source-pro-service/_index.md" },
+          "consulting": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/오픈소스-컨설팅/", "file": "kr/sw-technology-service/open-source-pro-service/consulting.md" },
+          "license": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/오픈소스-라이선스/", "file": "kr/sw-technology-service/open-source-pro-service/license.md" },
+          "technical-service": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/오픈소스-기술서비스/", "file": "kr/sw-technology-service/open-source-pro-service/technical-service.md" },
+          "transition-build": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/오픈소스-전환구축/", "file": "kr/sw-technology-service/open-source-pro-service/transition-build.md" },
+          "governance-service": { "url": "https://s-core.co.kr/sw-technology-service/오픈소스-전문서비스/거버넌스-서비스/", "file": "kr/sw-technology-service/open-source-pro-service/governance-service.md" }
+        }
+      },
+      "careers": {
+        "career": { "url": "https://s-core.co.kr/careers/career/", "file": "kr/careers/career.md" },
+        "people-culture": { "url": "https://s-core.co.kr/careers/people-culture/", "file": "kr/careers/people-culture.md" }
+      },
+      "etc": {
+        "legal-notice": { "url": "https://s-core.co.kr/etc/legal-notice/", "file": "kr/etc/legal-notice.md" },
+        "oss-policy": { "url": "https://s-core.co.kr/etc/oss-policy/", "file": "kr/etc/oss-policy.md" }
+      }
+    },
+    "en": {
+      "home": { "url": "https://s-core.co.kr/en/", "file": "en/_home.md" },
+      "company": {
+        "s-core": { "url": "https://s-core.co.kr/en/company/s-core/", "file": "en/company/s-core.md" },
+        "contact-us": { "url": "https://s-core.co.kr/en/company/contact-us/", "file": "en/company/contact-us.md" }
+      }
+    }
+  },
+  "not_yet_crawled": {
+    "note": "scraper/crawl.py 로 추가 수집 가능",
+    "categories": [
+      "/insight/ — 인사이트 아티클",
+      "/newsroom/ — 뉴스룸",
+      "/etc/ir/ 및 IR 게시물",
+      "/docs/os, /docs/dbms, /docs/middleware, /docs/cloud-native — 기술 자료",
+      "post_os, post_dbms, post_middleware, post_cloudnative 게시물",
+      "영어 사이트 나머지 페이지 (~43개)"
+    ]
+  }
+}
