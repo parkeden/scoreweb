@@ -1,0 +1,38 @@
+---
+import "../styles/global.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import FloatingCTACluster from "../components/FloatingCTACluster.astro";
+
+export interface Props {
+  title: string;
+  description?: string;
+  lang?: "kr" | "en";
+  /** Hide chrome (header/footer/CTA) — useful for landing or special pages */
+  bare?: boolean;
+}
+
+const {
+  title,
+  description = "에스코어 — AI 기술 기반 디지털 혁신 SW 플랫폼 개발 및 DT 컨설팅 서비스 전문 기업",
+  lang = "kr",
+  bare = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang === "kr" ? "ko" : "en"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="bg-paper text-ink-100">
+    {!bare && <SiteHeader lang={lang} />}
+    <slot />
+    {!bare && <FloatingCTACluster />}
+    {!bare && <SiteFooter lang={lang} />}
+  </body>
+</html>

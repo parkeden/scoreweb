@@ -1,0 +1,94 @@
+/* =============================================================
+   S-Core PoC — Design Tokens (CSS Custom Properties)
+   Source: design-audit/tokens.json (Phase 0)
+   Used by: design-system/preview.html, site/src/styles (Phase 2)
+   ============================================================= */
+
+:root {
+  /* --- Brand --- */
+  --color-brand: #0098C2;
+  --color-brand-dark: #0078A0;
+  --color-brand-light: #33ADD0;
+  --color-brand-soft: #E6F4F8;
+  --color-brand-tint: #F2F9FB;
+
+  /* --- Accent --- */
+  --color-accent: #D63637;
+  --color-accent-dark: #B02526;
+
+  /* --- Ink (text + dark surface) --- */
+  --color-ink-950: #08152A;
+  --color-ink-900: #0A1A33;
+  --color-ink-800: #172A4D;
+  --color-ink-700: #1B2D5F;
+  --color-ink-500: #475569;
+  --color-ink-400: #64748B;
+  --color-ink-300: #94A3B8;
+  --color-ink-100: #333333;
+
+  /* --- Surface --- */
+  --color-paper: #FFFFFF;
+  --color-paper-alt: #F7FAFC;
+  --color-surface-soft: #F5F5F5;
+
+  /* --- Typography --- */
+  --font-sans: "Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans", system-ui, sans-serif;
+
+  /* Type scale (cleaned from observed 28.5/18.75 etc.) */
+  --text-display: 64px;
+  --text-display-lh: 72px;
+  --text-h1: 48px;
+  --text-h1-lh: 56px;
+  --text-h2: 36px;
+  --text-h2-lh: 44px;
+  --text-h3: 28px;
+  --text-h3-lh: 36px;
+  --text-h4: 20px;
+  --text-h4-lh: 28px;
+  --text-body: 16px;
+  --text-body-lh: 26px;
+  --text-label: 13px;
+  --text-label-lh: 18px;
+
+  /* --- Spacing (Tailwind-aligned 4px scale) --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* --- Layout --- */
+  --max-content: 1200px;
+  --header-height: 60px;
+  --section-y-padding: 96px;
+
+  /* --- Radii --- */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-card-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card-md: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-elevated: 0 12px 40px rgba(15, 23, 42, 0.10);
+  --shadow-brand-glow: 0 12px 40px rgba(0, 152, 194, 0.25);
+
+  /* --- Letter spacing (-0.02em on headings, signature pattern) --- */
+  --tracking-tight: -0.02em;
+  --tracking-normal: -0.01em;
+}
+
+/* Hero dark grid utility (reused across pages) */
+.hero-grid-bg {
+  background:
+    radial-gradient(1200px 600px at 20% 30%, rgba(0,152,194,0.18), transparent 60%),
+    radial-gradient(800px 400px at 80% 70%, rgba(13, 71, 161, 0.18), transparent 60%),
+    linear-gradient(180deg, var(--color-ink-950) 0%, var(--color-ink-900) 50%, #0F2046 100%);
+}

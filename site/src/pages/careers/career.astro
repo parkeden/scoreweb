@@ -1,0 +1,261 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const breadcrumb = ["커리어", "채용"];
+
+const jobCategories = [
+  {
+    title: "Biz./IT 컨설팅",
+    body: "고객의 비즈니스 개선 및 프로세스 최적화를 위해 혁신 과제를 도출하고 해결 방안을 제시하는 업무.",
+    subcategories: ["디지털마케팅컨설팅", "프로세스컨설팅", "기준정보컨설팅"],
+    open: true,
+  },
+  {
+    title: "플랫폼 개발",
+    body: "IT 및 솔루션을 활용해 고객의 비즈니스 요구사항을 만족시키는 플랫폼·소프트웨어 설계·구현 업무.",
+    subcategories: ["소프트웨어플랫폼개발", "클라우드플랫폼개발"],
+    open: false,
+  },
+  {
+    title: "오픈소스 기술지원",
+    body: "고객사의 플랫폼·소프트웨어 유지보수 및 오픈소스SW 기술서비스 업무.",
+    subcategories: [],
+    open: false,
+  },
+  {
+    title: "영업",
+    body: "고객사 대상 컨설팅·플랫폼·오픈소스 사업 발굴, 수주, 계약 관리.",
+    subcategories: [],
+    open: false,
+  },
+  {
+    title: "경영지원",
+    body: "재무·인사·구매·기획 등 경영 전반 지원.",
+    subcategories: [],
+    open: false,
+  },
+];
+
+const newGradSteps = [
+  { step: "Step 01", title: "서류전형" },
+  { step: "Step 02", title: "직무적성검사", note: "GSAT (컨설팅) / SW역량테스트 (SW)" },
+  { step: "Step 03", title: "면접전형" },
+  { step: "Step 04", title: "채용검진" },
+  { step: "Step 05", title: "최종합격", final: true },
+];
+
+const experiencedSteps = [
+  { step: "Step 01", title: "서류전형" },
+  { step: "Step 02", title: "면접전형" },
+  { step: "Step 03", title: "채용검진" },
+  { step: "Step 04", title: "최종합격", final: true },
+];
+
+const guidance = [
+  "국가보훈대상자 관련 법령 의거 우대",
+  "장애인에 대해 공정하고 평등한 기준으로 평가",
+  "입사 지원서 개인 정보는 채용 목적 외 사용하지 않음",
+  "학력·경력 허위 기재 시 입사 취소",
+  "해외여행 결격 사유 없어야 함",
+];
+
+const faqs = [
+  { q: "원서 접수는 어떻게 하나요?", a: "채용 공고가 등록되는 시점에 본 사이트의 채용 공고 페이지를 통해 온라인으로 접수하실 수 있습니다." },
+  { q: "지원서 접수 기간은 어떻게 되나요?", a: "신입의 경우 상·하반기 정기 채용을 실시하고 있으며, 경력의 경우 상시 채용을 진행합니다. 자세한 일정은 채용 공고를 참고해주세요." },
+  { q: "전형 절차는 어떻게 되나요?", a: "본 페이지의 \"채용 절차\" 섹션에 신입/경력 각각의 단계별 절차가 명시되어 있습니다." },
+  { q: "과거에 에스코어에 지원한 적이 있습니다. 다시 지원해도 되나요?", a: "네, 가능합니다. 별도의 횟수 제한은 없으며 매 채용에 적합한 자격 요건을 충족하시면 지원하실 수 있습니다." },
+  { q: "신입 채용 지원서 내용을 수정하고 싶은데 어떻게 하나요?", a: "지원 마감 전까지는 마이페이지에서 직접 수정 가능합니다. 마감 이후에는 수정이 어렵습니다." },
+  { q: "외국어 성적이 없으면 지원이 불가능한가요?", a: "직무에 따라 차이가 있습니다. 해당 채용 공고의 자격 요건을 확인해주세요." },
+  { q: "채용과 관련된 문의는 어떻게 해야 하나요?", a: "corerec@samsung.com 으로 이메일 주시면 채용 담당자가 답변드립니다." },
+];
+---
+
+<Layout title="에스코어 — 채용 안내" lang="kr">
+  <!-- HERO · IMAGE -->
+  <section class="relative bg-ink-800 overflow-hidden h-[360px]">
+    <svg class="absolute inset-0 w-full h-full opacity-30" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="careersHero" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#1e40af"/>
+          <stop offset="1" stop-color="#3b82f6"/>
+        </linearGradient>
+      </defs>
+      <rect width="100" height="100" fill="url(#careersHero)"/>
+      <g stroke="#fff" stroke-width="0.06" fill="none" opacity="0.4">
+        <circle cx="20" cy="80" r="60"/>
+        <circle cx="80" cy="20" r="60"/>
+      </g>
+    </svg>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-900/60 to-transparent"></div>
+    <div class="relative max-w-content mx-auto px-6 h-full flex flex-col justify-center text-white">
+      <nav class="text-xs text-white/60 mb-4">
+        {breadcrumb.map((crumb, i) => (
+          <>
+            <span>{crumb}</span>
+            {i < breadcrumb.length - 1 && <span class="mx-1.5">›</span>}
+          </>
+        ))}
+      </nav>
+      <h1 class="text-5xl font-extrabold mb-3">직무 소개 및 채용 절차</h1>
+      <p class="text-lg text-white/80">열정적인 인재와 함께 새로운 가치를 창조합니다.</p>
+    </div>
+  </section>
+
+  <!-- 직무소개 (AccordionList) -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-10">
+        <h2 class="text-3xl font-extrabold">직무 소개</h2>
+        <span class="text-base font-medium text-ink-400">Job Categories</span>
+      </div>
+
+      <div class="space-y-3">
+        {jobCategories.map((cat) => (
+          <details
+            open={cat.open}
+            class="group bg-white border border-slate-200 rounded-lg overflow-hidden hover:border-brand transition"
+          >
+            <summary class="flex items-center justify-between cursor-pointer px-5 py-4 hover:bg-slate-50 list-none">
+              <span class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 bg-brand rounded-sm"></span>
+                <span class="font-bold">{cat.title}</span>
+              </span>
+              <svg class="text-ink-400 transition-transform group-open:rotate-180" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 pt-2 text-sm text-ink-700 leading-relaxed">
+              {cat.body}
+              {cat.subcategories.length > 0 && (
+                <div class="flex flex-wrap gap-2 mt-4">
+                  {cat.subcategories.map((sc) => (
+                    <span class="px-3 py-1 bg-brand-soft text-brand-dark text-xs font-semibold rounded">{sc}</span>
+                  ))}
+                </div>
+              )}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 채용 절차 (ProcessFlow) -->
+  <section class="py-20 bg-paper-alt border-y border-slate-100">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-10">
+        <h2 class="text-3xl font-extrabold">채용 절차</h2>
+        <span class="text-base font-medium text-ink-400">Hiring Process</span>
+      </div>
+
+      <h3 class="text-xl font-extrabold mb-6">신입사원</h3>
+      <div class="overflow-x-auto mb-12">
+        <ol class="flex items-stretch gap-3 pb-2 min-w-max">
+          {newGradSteps.map((step, i) => (
+            <>
+              <li class:list={["rounded-lg p-5 min-w-[180px]", step.final ? "bg-brand text-white" : "bg-white border border-slate-200"]}>
+                <div class:list={["text-xs font-bold uppercase tracking-wider mb-1", step.final ? "opacity-80" : "text-brand"]}>{step.step}</div>
+                <div class="font-bold">{step.title}</div>
+                {step.note && <div class="text-xs text-ink-500 mt-1">{step.note}</div>}
+                {step.final && (
+                  <svg class="mt-2" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="m5 12 5 5L20 7"/>
+                  </svg>
+                )}
+              </li>
+              {i < newGradSteps.length - 1 && (
+                <li class="self-center text-brand flex-none">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="m9 18 6-6-6-6"/>
+                  </svg>
+                </li>
+              )}
+            </>
+          ))}
+        </ol>
+      </div>
+
+      <h3 class="text-xl font-extrabold mb-6">경력사원</h3>
+      <div class="overflow-x-auto">
+        <ol class="flex items-stretch gap-3 pb-2 min-w-max">
+          {experiencedSteps.map((step, i) => (
+            <>
+              <li class:list={["rounded-lg p-5 min-w-[180px]", step.final ? "bg-brand text-white" : "bg-white border border-slate-200"]}>
+                <div class:list={["text-xs font-bold uppercase tracking-wider mb-1", step.final ? "opacity-80" : "text-brand"]}>{step.step}</div>
+                <div class="font-bold">{step.title}</div>
+                {step.final && (
+                  <svg class="mt-2" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="m5 12 5 5L20 7"/>
+                  </svg>
+                )}
+              </li>
+              {i < experiencedSteps.length - 1 && (
+                <li class="self-center text-brand flex-none">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="m9 18 6-6-6-6"/>
+                  </svg>
+                </li>
+              )}
+            </>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 지원자 안내사항 -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6 grid md:grid-cols-[200px_1fr] gap-10 items-start">
+      <h2 class="text-2xl font-extrabold text-brand">지원자 안내</h2>
+      <ul class="space-y-2 text-ink-700">
+        {guidance.map((g) => (
+          <li class="flex gap-2">
+            <span class="text-brand flex-none mt-0.5">▸</span>
+            <span>{g}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- 채용 서류 반환 안내 -->
+  <section class="py-20 bg-paper-alt border-y border-slate-100">
+    <div class="max-w-content mx-auto px-6 grid md:grid-cols-[200px_1fr] gap-10 items-start">
+      <h2 class="text-2xl font-extrabold text-brand">채용 서류 반환</h2>
+      <div class="text-ink-700 leading-[1.85] space-y-3">
+        <p><strong class="text-ink-900">「채용절차의 공정화에 관한 법률」 제11조 제6항 근거.</strong> 최종합격자 발표 이후 14일 이내 청구 가능 (홈페이지/전자우편 제출 또는 자발적 제출 시 제외).</p>
+        <p>채용 서류는 최종 합격자 발표 후 <strong class="text-ink-900">180일간 보관</strong>, 이후 개인정보보호법에 따라 지체 없이 파기됩니다.</p>
+        <p class="text-sm text-ink-500">반환 신청: 최종합격자 발표일 기준 180일 이내 채용 서류 반환청구서를 <a href="mailto:corerec@samsung.com" class="text-brand font-semibold hover:underline">corerec@samsung.com</a> 으로 제출. 청구 수신일로부터 14일 이내 우편 반환, 소요비용은 회사가 부담합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-10">
+        <h2 class="text-3xl font-extrabold">자주 묻는 질문</h2>
+        <span class="text-base font-medium text-ink-400">FAQ</span>
+      </div>
+      <div class="space-y-3">
+        {faqs.map((f) => (
+          <details class="group bg-paper-alt rounded-lg overflow-hidden hover:bg-brand-tint transition">
+            <summary class="flex items-center justify-between cursor-pointer px-5 py-4 list-none">
+              <span class="flex items-center gap-3 font-semibold text-ink-900">
+                <span class="text-brand text-sm">Q</span>
+                {f.q}
+              </span>
+              <svg class="text-ink-400 transition-transform group-open:rotate-180" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </summary>
+            <div class="px-5 pb-5 pt-2 text-sm text-ink-700 leading-relaxed flex gap-3">
+              <span class="text-brand text-sm font-bold flex-none">A</span>
+              <span>{f.a}</span>
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

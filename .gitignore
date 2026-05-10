@@ -37,3 +37,9 @@ npm-debug.log*
 # Scraper raw outputs (large, regenerable)
 scraper/_raw/
 scraper/.cache/
+
+# Sandbox debris (created by Claude's bash sandbox during dev,
+# not part of the project)
+.git2/
+_test_workspace.txt
+.patches/

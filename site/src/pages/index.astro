@@ -1,0 +1,341 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const consultingOfferings = [
+  { title: "디지털 혁신 컨설팅", body: "비즈니스 경쟁력 향상과 고객경험의 혁신을 위한 디지털 전환(Transformation) 컨설팅 서비스", href: "/management-consulting/digital-process-optimization" },
+  { title: "데이터 컨설팅", body: "기업 운영 전반의 데이터 관리체계 수립 및 솔루션 컨설팅 서비스", href: "/management-consulting/data-consulting" },
+  { title: "디지털마케팅 컨설팅", body: "End-to-End 디지털마케팅 컨설팅 및 마케팅 운영 최적화 서비스", href: "/management-consulting/digital-marketing-consulting" },
+];
+
+const techOfferings = [
+  { title: "오픈소스 소프트웨어 (OSS)", body: "다양한 오픈소스를 전문 조직의 기술지원 서비스를 통해 쉽고 효율적인 개발 서비스 제공", href: "/sw-technology-service/open-source-offering" },
+  { title: "클라우드(Cloud) 플랫폼", body: "하이브리드·멀티 클라우드 운영 및 클라우드 매니지먼트 플랫폼 제공", href: "/sw-technology-service/cloud-platform" },
+  { title: "엔터프라이즈 솔루션", body: "비즈니스 경쟁력 향상을 위한 솔루션 제공 (iMDP™, IDP, CafeNote, DeepScan)", href: "/sw-technology-service/dev-platform" },
+];
+
+const insights = [
+  {
+    label: "하이라이트",
+    title: "마이데이터 비즈니스를 위한 Next Step: 마이데이터 플랫폼 핵심 전략",
+    body: "금융 분야를 중심으로 진행 중인 마이데이터 현황과 최근 새롭게 추가된 이슈를 짚어보고 에스코어가 제시하는 마이데이터 플랫폼 핵심 전략을 알아 보십시오.",
+    href: "#",
+    grad: "from-blue-700 to-brand-dark",
+  },
+  {
+    label: "하이라이트",
+    title: "마이데이터와 디지털 금융 혁신",
+    body: "금융 시장 판도가 바뀌고 있습니다. 입체적이고 연결된 사고로 메가 트렌드를 담아내는 플랫폼 기반의 비즈니스 모델을 추구해야 합니다.",
+    href: "#",
+    grad: "from-ink-800 to-blue-600",
+  },
+];
+
+const articles = [
+  { badge: "elastic", title: "Search AI 플랫폼의 완성: Elasticsearch 9가 실현하는 고성능 벡터 엔진과 통합 거버넌스", grad: "from-amber-400 to-orange-600" },
+  { badge: "Redis", title: "Redis Persistence 설정 끄고 사용하기", grad: "from-rose-500 to-red-700" },
+  { badge: "Zabbix", title: "Zabbix 이벤트 처리를 Ansible로 자동화", grad: "from-red-600 to-pink-600" },
+  { badge: "K8s", title: "쿠버네티스를 꼭 사용해야 할까?", grad: "from-violet-700 to-purple-900" },
+];
+---
+
+<Layout title="에스코어 — AI 시대의 디지털 혁신 파트너" lang="kr">
+  <!-- HERO · DARK Variant B (illustration-forward) -->
+  <section class="relative">
+    <div class="relative hero-grid-bg overflow-hidden">
+      <div class="relative max-w-content mx-auto px-6 pt-24 pb-10 md:pt-32 md:pb-12 grid lg:grid-cols-[1.1fr_1fr] gap-10 items-center">
+        <div class="text-white">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3 py-1 text-xs font-semibold mb-6 backdrop-blur">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+            AI Era Digital Transformation Partner
+          </div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.1] mb-5">
+            데이터와 AI가 <br/>
+            <span class="text-brand-light">기업의 의사결정</span>이 되는 시대
+          </h1>
+          <p class="text-lg text-white/80 leading-relaxed max-w-xl mb-8">
+            삼성 관계사로부터 검증된 컨설팅 · SW 기술 역량으로,<br class="hidden md:block"/>
+            AI 전환의 전략부터 구현·운영까지 한 흐름으로 책임집니다.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#offering" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark transition text-white font-semibold px-6 py-3.5 rounded-md">
+              오퍼링 살펴보기
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#download" class="inline-flex items-center gap-2 border border-white/30 hover:bg-white/10 transition text-white font-semibold px-6 py-3.5 rounded-md">
+              회사소개서 다운로드
+            </a>
+          </div>
+        </div>
+
+        <!-- Isometric layered SVG illustration -->
+        <div class="relative flex justify-center items-center">
+          <div class="absolute inset-0 rounded-full" style="background: radial-gradient(closest-side, rgba(0,152,194,0.35), transparent 70%); filter: blur(20px);"></div>
+          <svg viewBox="0 0 540 500" class="relative w-full" style="max-width:540px" preserveAspectRatio="xMidYMid meet"
+               xmlns="http://www.w3.org/2000/svg" role="img"
+               aria-label="기업 데이터 레이어와 AI 코어를 연결하는 isometric 네트워크 일러스트레이션">
+            <defs>
+              <linearGradient id="vbLayerTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5BC1DD"/><stop offset="1" stop-color="#0098C2"/></linearGradient>
+              <linearGradient id="vbLayerMid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0098C2"/><stop offset="1" stop-color="#005d7a"/></linearGradient>
+              <linearGradient id="vbLayerBot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3b56"/><stop offset="1" stop-color="#08152A"/></linearGradient>
+              <radialGradient id="vbCore" cx="0.5" cy="0.5" r="0.5">
+                <stop offset="0" stop-color="#A6F0FF" stop-opacity="0.95"/>
+                <stop offset="0.55" stop-color="#33ADD0" stop-opacity="0.6"/>
+                <stop offset="1" stop-color="#0078A0" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="vbBgGlow" cx="0.5" cy="0.4" r="0.6">
+                <stop offset="0" stop-color="#0098C2" stop-opacity="0.25"/>
+                <stop offset="1" stop-color="#0098C2" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="540" height="500" fill="url(#vbBgGlow)"/>
+
+            <!-- BOTTOM layer (Enterprise Data) -->
+            <g>
+              <polygon points="270,360 470,400 270,440 70,400" fill="url(#vbLayerBot)" stroke="#33ADD0" stroke-opacity="0.5" stroke-linejoin="round"/>
+              <text x="270" y="403" text-anchor="middle" dominant-baseline="middle" fill="#7FE8FF" font-size="11" font-weight="700" letter-spacing="0.18em" font-family="Pretendard, sans-serif">ENTERPRISE DATA</text>
+              <g fill="#7FE8FF" opacity="0.85">
+                <circle cx="170" cy="395" r="2.5"/><circle cx="220" cy="380" r="2.5"/><circle cx="320" cy="412" r="2.5"/>
+                <circle cx="370" cy="396" r="2.5"/><circle cx="140" cy="403" r="2.5"/><circle cx="395" cy="408" r="2.5"/>
+              </g>
+            </g>
+
+            <!-- MIDDLE layer (Platform · Governance) -->
+            <g>
+              <polygon points="270,254 430,290 270,326 110,290" fill="url(#vbLayerMid)" stroke="#33ADD0" stroke-opacity="0.6" stroke-linejoin="round"/>
+              <text x="270" y="293" text-anchor="middle" dominant-baseline="middle" fill="#fff" font-size="12" font-weight="700" letter-spacing="0.18em" font-family="Pretendard, sans-serif">PLATFORM · GOVERNANCE</text>
+            </g>
+
+            <!-- TOP layer (AI · Agents) -->
+            <g>
+              <polygon points="270,148 390,180 270,212 150,180" fill="url(#vbLayerTop)" stroke="#A6F0FF" stroke-opacity="0.7" stroke-linejoin="round"/>
+              <text x="270" y="183" text-anchor="middle" dominant-baseline="middle" fill="#08152A" font-size="12" font-weight="800" letter-spacing="0.18em" font-family="Pretendard, sans-serif">AI · AGENTS</text>
+            </g>
+
+            <!-- Connector lines -->
+            <g stroke="#7FE8FF" stroke-width="1.2" fill="none" opacity="0.55">
+              <line x1="170" y1="380" x2="190" y2="308"/>
+              <line x1="270" y1="360" x2="270" y2="326"/>
+              <line x1="370" y1="380" x2="350" y2="308"/>
+              <line x1="190" y1="272" x2="210" y2="196"/>
+              <line x1="270" y1="254" x2="270" y2="212"/>
+              <line x1="350" y1="272" x2="330" y2="196"/>
+              <line x1="270" y1="148" x2="270" y2="120"/>
+            </g>
+
+            <!-- AI CORE (drawn last) -->
+            <g transform="translate(270 80)">
+              <circle r="55" fill="url(#vbCore)"/>
+              <circle r="26" fill="#0A1A33" stroke="#A6F0FF" stroke-width="1.5"/>
+              <text y="6" text-anchor="middle" fill="#A6F0FF" font-size="20" font-weight="800" font-family="Pretendard, sans-serif">AI</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Trust strip at bottom of hero -->
+      <div class="relative border-t border-white/10 bg-white/[0.03] backdrop-blur">
+        <div class="max-w-content mx-auto px-6 py-5 grid grid-cols-2 md:grid-cols-4 gap-y-3 gap-x-6 text-white">
+          <div class="flex items-baseline gap-2">
+            <span class="text-xs uppercase tracking-wider text-white/50 font-semibold">설립</span>
+            <span class="text-xl font-extrabold">2007</span>
+            <span class="text-xs text-white/50">· 19년</span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="text-xs uppercase tracking-wider text-white/50 font-semibold">2025 매출</span>
+            <span class="text-xl font-extrabold">1,090<span class="text-sm text-white/60 font-bold">억</span></span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="text-xs uppercase tracking-wider text-white/50 font-semibold">임직원</span>
+            <span class="text-xl font-extrabold">404<span class="text-sm text-white/60 font-bold">명</span></span>
+          </div>
+          <div class="flex items-baseline gap-2">
+            <span class="text-xs uppercase tracking-wider text-white/50 font-semibold">국제 인증</span>
+            <span class="text-sm font-bold">ISO/IEC 5230 · 18974</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accelerate intro -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div class="aspect-[4/3] bg-gradient-to-br from-blue-700 to-brand rounded-2xl relative overflow-hidden">
+        <svg class="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 100 75" preserveAspectRatio="none">
+          <g stroke="#fff" stroke-width="0.3" fill="none">
+            <circle cx="30" cy="40" r="20"/>
+            <path d="M5 60 L25 50 L40 35 L60 30 L75 20 L95 15"/>
+            <circle cx="60" cy="30" r="3" fill="#fff" opacity="0.6"/>
+            <circle cx="40" cy="35" r="3" fill="#fff" opacity="0.6"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <h2 class="text-4xl font-extrabold mb-4 leading-tight">
+          Accelerate Your<br/>Digital Transformation
+        </h2>
+        <p class="text-ink-500 leading-[1.85] mb-4">
+          산업 전반에서 급격하게 확산되는 디지털 패러다임에 어떻게 대응해야 할까요?
+        </p>
+        <p class="text-ink-500 leading-[1.85] mb-4">
+          기존의 방식은 한계가 있습니다. 기업의 모든 것 — 사업 모델, 운영 전략, 조직, 시스템 및 고객 경험을 디지털 기반으로 변화시켜야 합니다.
+        </p>
+        <p class="text-ink-500 leading-[1.85] mb-6">
+          에스코어는 <strong class="text-ink-900">삼성계열 IT 경영 컨설팅 & 소프트웨어 기술 서비스 제공 전문 기업</strong>으로 고객의 니즈를 이해하고, 깊이 있는 통찰로 대응 방안을 제시하며, 최신 기술을 신속하게 최적화하여 제공합니다.
+        </p>
+        <a href="/company/s-core" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark transition text-white font-semibold px-5 py-3 rounded-md text-sm">
+          회사개요 보기 →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight 2-up -->
+  <section class="py-20 bg-gradient-to-b from-brand-tint to-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-12">
+        <h2 class="text-3xl font-extrabold">Insight</h2>
+        <span class="text-base font-medium text-ink-400">인사이트</span>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        {insights.map((it) => (
+          <a href={it.href} class="bg-white rounded-xl overflow-hidden shadow-card hover:shadow-elevated transition group block">
+            <div class:list={["aspect-[16/9] bg-gradient-to-br relative", it.grad]}>
+              <svg class="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 100 56" preserveAspectRatio="none">
+                <g stroke="#fff" stroke-width="0.3" fill="none">
+                  <path d="M10 40 L20 35 L30 38 L40 25 L50 30 L60 18 L70 22 L80 12 L90 16"/>
+                  <circle cx="60" cy="18" r="2" fill="#fff"/>
+                </g>
+              </svg>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-bold uppercase tracking-wider text-brand">{it.label}</span>
+              <h3 class="text-xl font-bold mt-2 mb-3 group-hover:text-brand transition">{it.title}</h3>
+              <p class="text-sm text-ink-500 leading-relaxed mb-4">{it.body}</p>
+              <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand">
+                자세히 보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 최신 아티클 4-up -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10">최신 아티클</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {articles.map((a) => (
+          <a href="#" class="group block">
+            <div class:list={["aspect-square rounded-lg overflow-hidden mb-3 relative bg-gradient-to-br", a.grad]}>
+              <div class="absolute top-3 left-3 bg-white/90 text-xs font-bold px-2 py-1 rounded">{a.badge}</div>
+            </div>
+            <h3 class="text-sm font-bold leading-snug group-hover:text-brand transition">{a.title}</h3>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERING -->
+  <section id="offering" class="py-20 bg-paper-alt border-y border-slate-100">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-3">
+        <h2 class="text-4xl font-extrabold tracking-tight">OFFERING</h2>
+        <span class="text-2xl font-bold text-brand">오퍼링</span>
+      </div>
+      <p class="text-ink-500 max-w-3xl mb-14">
+        디지털 혁신을 위한 엔드투엔드 컨설팅, IT 플랫폼 및 솔루션을 제공합니다.
+      </p>
+
+      <!-- Management Consulting -->
+      <div class="mb-16">
+        <div class="flex items-baseline gap-3 mb-6">
+          <h3 class="text-2xl font-extrabold">매니지먼트 컨설팅</h3>
+          <span class="text-sm font-medium text-ink-400">Management Consulting</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          {consultingOfferings.map((s) => (
+            <a href={s.href} class="bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-brand hover:shadow-card transition group block">
+              <div class="aspect-[16/10] bg-gradient-to-br from-ink-700 to-brand-dark relative">
+                <svg class="absolute inset-0 w-full h-full opacity-25" viewBox="0 0 100 60" preserveAspectRatio="none">
+                  <g stroke="#fff" stroke-width="0.3" fill="none">
+                    <path d="M0 30 H100 M30 0 V60"/>
+                    <circle cx="30" cy="30" r="4"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="p-6">
+                <h4 class="text-lg font-bold mb-2 group-hover:text-brand transition">{s.title}</h4>
+                <p class="text-sm text-ink-500 leading-relaxed mb-4">{s.body}</p>
+                <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand">
+                  자세히 보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- SW Technology Service -->
+      <div>
+        <div class="flex items-baseline gap-3 mb-6">
+          <h3 class="text-2xl font-extrabold">소프트웨어 테크놀로지 서비스</h3>
+          <span class="text-sm font-medium text-ink-400">SW Technology Service</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          {techOfferings.map((s) => (
+            <a href={s.href} class="bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-brand hover:shadow-card transition group block">
+              <div class="aspect-[16/10] bg-gradient-to-br from-brand-dark to-brand-light relative">
+                <svg class="absolute inset-0 w-full h-full opacity-25" viewBox="0 0 100 60" preserveAspectRatio="none">
+                  <g stroke="#fff" stroke-width="0.4" fill="none">
+                    <path d="M20 35 q5 -8 12 -8 q4 -8 12 -8 q8 0 10 8 q8 0 8 8" />
+                  </g>
+                </svg>
+              </div>
+              <div class="p-6">
+                <h4 class="text-lg font-bold mb-2 group-hover:text-brand transition">{s.title}</h4>
+                <p class="text-sm text-ink-500 leading-relaxed mb-4">{s.body}</p>
+                <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand">
+                  자세히 보기 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsroom highlight -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-10">
+        <h2 class="text-3xl font-extrabold">Newsroom</h2>
+        <span class="text-base font-medium text-ink-400">뉴스룸</span>
+      </div>
+      <a href="#" class="block bg-paper-alt rounded-xl p-8 hover:shadow-card transition border border-slate-200 hover:border-brand group">
+        <div class="text-xs font-bold uppercase tracking-wider text-brand mb-2">언론보도</div>
+        <h3 class="text-xl md:text-2xl font-bold mb-3 group-hover:text-brand transition">
+          오픈소스 확산 공로 인정 — 에스코어, 과기정통부 표창 수상
+        </h3>
+        <p class="text-ink-500 leading-relaxed">
+          에스코어는 지난 12월 5일 코엑스에서 개최된 '2025 오픈소스 페스티벌'에서 '과학기술정보통신부 주관 공개소프트웨어(SW) 및 SW품질·안전 유공' 표창을 수상했습니다.
+        </p>
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA closing -->
+  <section class="py-20 bg-ink-900 text-white">
+    <div class="max-w-content mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold mb-4">무엇이든 물어보세요</h2>
+      <p class="text-white/70 mb-8 max-w-xl mx-auto">에스코어가 성심성의껏 답변 드리겠습니다.</p>
+      <a href="/company/contact-us" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark transition text-white font-semibold px-8 py-4 rounded-md">
+        문의하기 →
+      </a>
+    </div>
+  </section>
+</Layout>
