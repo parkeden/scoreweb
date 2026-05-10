@@ -1,0 +1,244 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+
+const breadcrumb = ["오퍼링", "SW 테크놀로지", "Gen. AI 플랫폼", "AI Ready 데이터 플랫폼"];
+
+const tags = ["Vector RAG", "Graph RAG", "멀티모달", "엔터프라이즈 거버넌스"];
+
+const whyWeDo = [
+  {
+    title: "정형·비정형 데이터의 지능형 AI 활용",
+    body: "Gen AI 시대에는 정확한 결과를 얻는 것이 무엇보다 중요. AI가 기업의 데이터 웨어하우스와 연결되지 않으면 부정확한 정보로 잘못된 의사결정을 내릴 수 있습니다. AI가 기업의 데이터 웨어하우스와 직접 연결되어 실시간 내부 데이터에 즉시 접근할 수 있는 환경이 필요합니다.",
+  },
+  {
+    title: "비즈니스 민첩성과 경쟁 우위",
+    body: "데이터 기반 의사결정의 속도가 경쟁 우위를 결정. AI와 데이터 웨어하우스가 연결된 환경에서는 \"경쟁사 대비 우리 성과는?\" 같은 전략적 질문에 즉시 답변 가능합니다.",
+  },
+  {
+    title: "전문가 노하우 활용",
+    body: "컨설팅, AI/머신러닝, 데이터 엔지니어링 분야에서 축적된 전문가 조직의 노하우. 다양한 산업 프로젝트 경험과 검증된 방법론·Best Practice 기반 최적화된 데이터 플랫폼 솔루션 제공.",
+  },
+];
+
+const features = [
+  {
+    title: "Enterprise Knowledge Base 구축",
+    body: "데이터를 체계적으로 수집·정제하여 AI Agent가 정확한 의사결정을 내릴 수 있도록 최적화. 지식 그래프 기반의 의미적 연결과 맥락 정보 포함.",
+  },
+  {
+    title: "Vector/Graph RAG 기반 LLM 정확도 향상",
+    body: "비정형 데이터 + 정형 데이터 연결, 질문 문맥의 관계 정보 증강. 단순 키워드 매칭이 아닌 데이터 간 의미적 관계 이해.",
+  },
+  {
+    title: "엔터프라이즈급 보안·거버넌스",
+    body: "데이터 접근 권한 관리, 암호화, 감사 추적. 데이터 품질 관리 및 거버넌스 체계 내장. 권한 있는 사용자는 자연어로 필요 정보 즉시 조회.",
+  },
+  {
+    title: "멀티모달 데이터 처리",
+    body: "텍스트, 이미지, 음성, 동영상 등 다양한 형태의 데이터를 통합 처리. 각 데이터 타입에 최적화된 임베딩 모델 활용한 크로스 모달 검색·분석 통합 플랫폼.",
+  },
+];
+
+const sampleQueries = [
+  "올해 부서 목표를 요약하고 주의할 지표를 알려줘.",
+  "우리 가장 수익성 높은 사업은 뭐지?",
+  "작년 대비 올해 성과가 좋아진 부서는 어디지?",
+  "금리 인상 시 고객 포트폴리오 신용 리스크 변화를 예측해줘.",
+];
+---
+
+<Layout title="에스코어 — AI Ready 데이터 플랫폼" lang="kr">
+  <!-- HERO · ILLUSTRATION (with isometric cube stack) -->
+  <section class="relative bg-paper-alt border-b border-slate-100">
+    <div class="max-w-content mx-auto px-6 py-20 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <nav class="text-xs text-ink-400 mb-4">
+          {breadcrumb.map((crumb, i) => (
+            <>
+              <span class:list={[i === breadcrumb.length - 1 ? "text-ink-900 font-semibold" : ""]}>{crumb}</span>
+              {i < breadcrumb.length - 1 && <span class="mx-1.5">›</span>}
+            </>
+          ))}
+        </nav>
+        <h1 class="text-5xl font-extrabold mb-4 leading-tight">
+          AI Ready<br/>데이터 플랫폼
+        </h1>
+        <p class="text-lg text-ink-500 leading-relaxed mb-6">
+          기업의 데이터 웨어하우스와 AI를 연결하여, 자연어 질의만으로 실시간 정확한 분석을 제공하는 end-to-end 데이터 플랫폼.
+        </p>
+        <div class="flex flex-wrap gap-2 mb-6">
+          {tags.map((t) => (
+            <span class="text-xs font-semibold text-brand bg-brand-soft px-2.5 py-1 rounded">{t}</span>
+          ))}
+        </div>
+        <a href="/company/contact-us" class="inline-flex items-center gap-2 bg-brand hover:bg-brand-dark transition text-white font-semibold px-5 py-3 rounded-md text-sm">
+          제품 문의하기 →
+        </a>
+      </div>
+
+      <!-- Cube illustration (from preview.html, dots fixed) -->
+      <div class="flex justify-center">
+        <svg viewBox="0 0 360 400" class="w-full" style="max-width:380px" preserveAspectRatio="xMidYMid meet"
+             xmlns="http://www.w3.org/2000/svg" role="img"
+             aria-label="AI Ready 데이터 플랫폼 — 두 큐브 스택과 데이터 디스크 일러스트">
+          <defs>
+            <linearGradient id="cTopT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FE8FF"/><stop offset="1" stop-color="#33ADD0"/></linearGradient>
+            <linearGradient id="cTopR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0098C2"/><stop offset="1" stop-color="#0078A0"/></linearGradient>
+            <linearGradient id="cTopL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0078A0"/><stop offset="1" stop-color="#005d7a"/></linearGradient>
+            <linearGradient id="cBotT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#33ADD0"/><stop offset="1" stop-color="#0098C2"/></linearGradient>
+            <linearGradient id="cBotR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0078A0"/><stop offset="1" stop-color="#005d7a"/></linearGradient>
+            <linearGradient id="cBotL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#005d7a"/><stop offset="1" stop-color="#0a3447"/></linearGradient>
+            <radialGradient id="cBg" cx="0.5" cy="0.5" r="0.55">
+              <stop offset="0" stop-color="#0098C2" stop-opacity="0.25"/>
+              <stop offset="1" stop-color="#0098C2" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="360" height="400" fill="url(#cBg)"/>
+          <!-- BOTTOM cube (drawn first/behind) -->
+          <g transform="translate(180 130)" stroke="#0a3447" stroke-width="1" stroke-linejoin="round">
+            <polygon points="69,40 0,80 0,160 69,120" fill="url(#cBotR)"/>
+            <polygon points="-69,40 0,80 0,160 -69,120" fill="url(#cBotL)"/>
+            <polygon points="0,0 69,40 0,80 -69,40" fill="url(#cBotT)"/>
+            <g fill="#A6F0FF" opacity="0.85">
+              <circle cx="-48" cy="70" r="2.5"/>
+              <circle cx="-22" cy="95" r="2.5"/>
+              <circle cx="-46" cy="115" r="2.5"/>
+              <circle cx="48" cy="70" r="2.5"/>
+              <circle cx="22" cy="95" r="2.5"/>
+              <circle cx="46" cy="115" r="2.5"/>
+            </g>
+          </g>
+          <!-- TOP cube (drawn last, sits on bottom cube) -->
+          <g transform="translate(180 50)" stroke="#005d7a" stroke-width="1" stroke-linejoin="round">
+            <polygon points="52,30 0,60 0,120 52,90" fill="url(#cTopR)"/>
+            <polygon points="-52,30 0,60 0,120 -52,90" fill="url(#cTopL)"/>
+            <polygon points="0,0 52,30 0,60 -52,30" fill="url(#cTopT)"/>
+            <text x="0" y="38" text-anchor="middle" fill="#08152A" font-size="20" font-weight="800" font-family="Pretendard, sans-serif">AI</text>
+          </g>
+          <!-- Disc stack -->
+          <g transform="translate(180 305)">
+            <ellipse cx="0" cy="0" rx="92" ry="14" fill="#005d7a" opacity="0.92"/>
+            <ellipse cx="0" cy="14" rx="92" ry="14" fill="#0078A0" opacity="0.94"/>
+            <ellipse cx="0" cy="28" rx="92" ry="14" fill="#0098C2" opacity="0.96"/>
+            <ellipse cx="0" cy="28" rx="92" ry="14" fill="none" stroke="#33ADD0" stroke-width="1" opacity="0.6"/>
+          </g>
+          <!-- Floating particles -->
+          <g fill="#7FE8FF" opacity="0.6">
+            <circle cx="50" cy="80" r="2"/>
+            <circle cx="310" cy="115" r="2"/>
+            <circle cx="40" cy="220" r="2"/>
+            <circle cx="320" cy="200" r="2"/>
+            <circle cx="160" cy="22" r="1.5"/>
+            <circle cx="295" cy="280" r="1.5"/>
+            <circle cx="55" cy="290" r="1.5"/>
+          </g>
+          <text x="180" y="385" text-anchor="middle" fill="#475569" font-size="11" font-weight="600" letter-spacing="0.18em" font-family="Pretendard, sans-serif">ENTERPRISE DATA · AI READY</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WE DO -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="text-sm font-semibold text-brand uppercase tracking-wider mb-3">Why We Do</div>
+      <h2 class="text-4xl font-extrabold leading-tight max-w-4xl mb-12">
+        기업의 데이터를 제대로 활용하기 위해서는 지능형 통합 플랫폼이 필요합니다.
+      </h2>
+      <div class="space-y-12">
+        {whyWeDo.map((item, i) => (
+          <div class="grid md:grid-cols-[180px_1fr] gap-8 items-start border-t border-slate-200 pt-8">
+            <div class="text-sm font-bold text-ink-300">{String(i + 1).padStart(2, "0")}</div>
+            <div>
+              <h3 class="text-xl font-bold mb-2">{item.title}</h3>
+              <p class="text-ink-500 leading-[1.8]">{item.body}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 제품 소개 -->
+  <section class="py-20 bg-paper-alt border-y border-slate-100">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-3">
+        <h2 class="text-3xl font-extrabold">제품 소개</h2>
+        <span class="text-base font-medium text-ink-400">Product</span>
+      </div>
+      <p class="text-ink-500 leading-relaxed mb-12 max-w-4xl">
+        기업의 DW와 AI를 연결하여 정형·비정형 데이터를 통합 분석하고, 자연어 질의만으로 정확한 분석 정보를 제공하는 <strong class="text-ink-900">end-to-end 데이터 플랫폼</strong>. 기업 내 분산된 시스템의 실시간 데이터를 통합하여 자연어 질문만으로 즉시 답변. 기업용 데이터 웨어하우스 + Vector/Graph RAG 기술 결합한 Hybrid 검색 시스템 → 신뢰할 수 있는 내부 데이터 기반의 정확한 분석 결과.
+      </p>
+
+      <h3 class="text-2xl font-extrabold mb-8 mt-8">특장점</h3>
+      <div class="grid md:grid-cols-2 gap-4">
+        {features.map((f) => (
+          <div class="bg-white border border-slate-200 rounded-xl p-6 hover:border-brand transition">
+            <h4 class="text-lg font-bold mb-3">{f.title}</h4>
+            <p class="text-sm text-ink-500 leading-relaxed">{f.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-3">
+        <h2 class="text-3xl font-extrabold">고객 사례</h2>
+        <span class="text-base font-medium text-ink-400">자연어 경영정보 조회 AI Agent</span>
+      </div>
+      <p class="text-ink-500 leading-relaxed mb-8 max-w-3xl">
+        "올해 부서 목표를 요약하고 주의할 지표를 알려줘." — 기존: 2~3시간. AI Ready 데이터 플랫폼: 10분 이내.
+      </p>
+
+      <!-- Sample queries -->
+      <div class="mb-10">
+        <div class="text-xs font-semibold uppercase tracking-wider text-brand mb-3">자연어 질의 예시</div>
+        <div class="grid md:grid-cols-2 gap-3">
+          {sampleQueries.map((q) => (
+            <div class="bg-brand-tint border-l-4 border-brand pl-4 py-3 text-sm text-ink-700 italic">"{q}"</div>
+          ))}
+        </div>
+      </div>
+
+      <!-- AS-IS / TO-BE -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border border-slate-200 rounded-xl bg-paper-alt p-7">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="bg-slate-100 text-ink-500 text-xs font-bold uppercase tracking-wider px-2 py-1 rounded">AS-IS</span>
+            <span class="text-sm text-ink-500">현재 상황</span>
+          </div>
+          <ol class="space-y-3 text-sm">
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-slate-200 text-ink-500 font-bold flex items-center justify-center flex-none">1</span><span>CEO가 IT 시스템 담당자에게 요청 전달</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-slate-200 text-ink-500 font-bold flex items-center justify-center flex-none">2</span><span>재무·영업·인사 시스템 각각 접근 → 데이터 수집</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-slate-200 text-ink-500 font-bold flex items-center justify-center flex-none">3</span><span>수동으로 리포트 작성·정제</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-slate-200 text-ink-500 font-bold flex items-center justify-center flex-none">4</span><span>2~3시간 후 정적 결과물 전달</span></li>
+          </ol>
+          <div class="mt-6 pt-5 border-t border-slate-200 text-xs text-ink-400 space-y-1.5">
+            <div class="flex items-start gap-2"><span class="text-accent">⚠</span> 실시간성 ✗ — 의사결정 시점에 옛 데이터</div>
+            <div class="flex items-start gap-2"><span class="text-accent">⚠</span> 개별 니즈 충족 어려움 — 표준 리포트만</div>
+          </div>
+        </div>
+
+        <div class="border-2 border-brand rounded-xl bg-brand-tint p-7">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="bg-brand text-white text-xs font-bold uppercase tracking-wider px-2 py-1 rounded">TO-BE</span>
+            <span class="text-sm text-ink-700 font-semibold">AI Ready 데이터 플랫폼</span>
+          </div>
+          <ol class="space-y-3 text-sm">
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-brand text-white font-bold flex items-center justify-center flex-none">1</span><span>CEO가 자연어로 직접 질의 ("부서 목표 요약해줘")</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-brand text-white font-bold flex items-center justify-center flex-none">2</span><span>AI Agent가 통합 플랫폼에서 실시간 데이터 연동</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-brand text-white font-bold flex items-center justify-center flex-none">3</span><span>Vector/Graph RAG로 관계까지 이해한 분석</span></li>
+            <li class="flex gap-3"><span class="w-6 h-6 rounded-full bg-brand text-white font-bold flex items-center justify-center flex-none">4</span><span>10분 이내 표·차트 시각화 결과 + BI 대시보드 자동 연계</span></li>
+          </ol>
+          <div class="mt-6 pt-5 border-t border-brand/30 text-xs text-brand-dark font-semibold space-y-1.5">
+            <div class="flex items-start gap-2"><span>✓</span> 실시간 · 자연어 · 즉시 응답</div>
+            <div class="flex items-start gap-2"><span>✓</span> 권한 관리 · 감사 추적 · 데이터 거버넌스 내장</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

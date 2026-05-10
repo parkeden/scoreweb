@@ -1,0 +1,63 @@
+---
+export interface Props {
+  lang?: "kr" | "en";
+}
+const { lang = "kr" } = Astro.props;
+
+const groups = lang === "kr"
+  ? [
+      {
+        title: "회사소개",
+        links: [
+          { href: "/company/s-core", label: "에스코어" },
+          { href: "/company/ceo", label: "CEO 인사말" },
+          { href: "/company/history", label: "연혁" },
+          { href: "/company/leadership/management-consulting", label: "리더십" },
+        ],
+      },
+      {
+        title: "오퍼링",
+        links: [
+          { href: "/management-consulting", label: "매니지먼트 컨설팅" },
+          { href: "/sw-technology-service", label: "SW 테크놀로지" },
+          { href: "/sw-technology-service/open-source-offering", label: "오픈소스" },
+        ],
+      },
+      {
+        title: "문서",
+        links: [
+          { href: "/etc/legal-notice", label: "법적 공지" },
+          { href: "/etc/oss-policy", label: "오픈소스 정책" },
+          { href: "/llms.txt", label: "/llms.txt" },
+          { href: "/llms-full.txt", label: "/llms-full.txt" },
+        ],
+      },
+    ]
+  : [];
+---
+
+<footer class="bg-ink-950 text-white/70 py-14 mt-20">
+  <div class="max-w-content mx-auto px-6 grid md:grid-cols-[2fr_1fr_1fr_1fr] gap-10">
+    <div>
+      <a href="/" class="flex items-center gap-1.5 text-2xl font-extrabold mb-4">
+        <span class="text-brand">S</span>
+        <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+        <span class="text-white">Core</span>
+      </a>
+      <p class="text-sm text-white/60 leading-relaxed max-w-md">
+        에스코어㈜ · AI 기술 기반 디지털 혁신 SW 플랫폼 개발 및 DT 컨설팅 서비스 전문 기업.
+      </p>
+      <p class="text-xs text-white/40 mt-4">© 2026 S-Core Co., Ltd.</p>
+    </div>
+    {groups.map((group) => (
+      <nav>
+        <h4 class="text-white text-sm font-bold mb-3">{group.title}</h4>
+        <ul class="space-y-1.5 text-sm">
+          {group.links.map((link) => (
+            <li><a href={link.href} class="hover:text-white transition-colors">{link.label}</a></li>
+          ))}
+        </ul>
+      </nav>
+    ))}
+  </div>
+</footer>

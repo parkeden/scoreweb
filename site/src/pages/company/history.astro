@@ -1,0 +1,230 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+interface YearEntry {
+  year: number;
+  current?: boolean;
+  events: { text: string; emphasis?: boolean }[];
+}
+
+const decades: { label: string; years: YearEntry[] }[] = [
+  {
+    label: "2020s",
+    years: [
+      {
+        year: 2025,
+        current: true,
+        events: [
+          { text: "「공개SW 및 SW품질·안전 유공자 표창」 과학기술정보통신부 장관 표창 수상" },
+          { text: "SCP(Samsung Cloud Platform) V2 출시" },
+          { text: "오픈소스 보안 국제표준 ISO/IEC 18974 획득" },
+          { text: "오픈소스 컴플라이언스 인증 ISO/IEC 5230 획득" },
+        ],
+      },
+      {
+        year: 2024,
+        events: [
+          { text: "고용노동부 K-디지털트레이닝 클라우드 신기술분야 선도기업 선정" },
+          { text: "Red Hat Advanced Business Partner(ABP) 취득" },
+          { text: "NH농협은행 오픈소스 거버넌스포털 구축" },
+        ],
+      },
+      {
+        year: 2023,
+        events: [
+          { text: "현대차 연구소 검색시스템 구축" },
+          { text: "모니모 마이데이터 서비스 구축" },
+          { text: "AI 기술 전문 TF 그룹 신설" },
+        ],
+      },
+      {
+        year: 2022,
+        events: [
+          { text: "SCP(Samsung Cloud Platform) 개발 참여" },
+          { text: "매출 1,000억 달성", emphasis: true },
+        ],
+      },
+      {
+        year: 2021,
+        events: [
+          { text: "마이데이터 플랫폼 iMDP™ 출시" },
+          { text: "Elastic 국내 유일 MSP(Managed Service Provider) 취득" },
+          { text: "본사 및 소프트웨어사업부 사무실 이전 (잠실)" },
+        ],
+      },
+    ],
+  },
+  {
+    label: "2010s",
+    years: [
+      {
+        year: 2019,
+        events: [
+          { text: "여성가족부 가족친화기업 인증" },
+          { text: "DeepScan, 글로벌 정식 서비스 개시" },
+          { text: "에스코어-KOVRA, \"VR 콘텐츠 소비자 행태 분석\" 심층 리포트 공동 발간" },
+          { text: "컨설팅사업부 사무실 이전(잠실)" },
+        ],
+      },
+      {
+        year: 2018,
+        events: [{ text: "에스코어 IT 인사이트 포럼 개최" }],
+      },
+      {
+        year: 2016,
+        events: [{ text: "Knox Portal 차세대 메일 엔진 관계사 확산 완료" }],
+      },
+      {
+        year: 2015,
+        events: [
+          { text: "에스코어-코어브릿지컨설팅 합병, 통합 에스코어 출범", emphasis: true },
+          { text: "일하기 좋은 기업 선정 (Job Planet)" },
+          { text: "(구)오픈타이드 코리아 내 컨설팅사업부 분사, 코어브릿지컨설팅 설립" },
+        ],
+      },
+      { year: 2014, events: [{ text: "mySingle 메일 엔진 개발" }] },
+      {
+        year: 2012,
+        events: [
+          { text: "삼성전자 Tizen 개발 지원, SDK 독자 개발" },
+          { text: "시장조사 전문 R&I센터 설립" },
+        ],
+      },
+      { year: 2011, events: [{ text: "에스코어로 사명 변경", emphasis: true }] },
+      {
+        year: 2010,
+        events: [
+          { text: "티맥스코어, 삼성SDS 자회사 편입" },
+          { text: "삼성 관계사 기준정보 컨설팅 수행" },
+        ],
+      },
+    ],
+  },
+  {
+    label: "2000s",
+    years: [
+      { year: 2009, events: [{ text: "티맥스 윈도우 베타 버전 발표" }] },
+      {
+        year: 2007,
+        events: [
+          { text: "대한민국 컨설팅대상 종합대상 수상" },
+          { text: "삼성전자 Global ERP 컨설팅 수행" },
+          { text: "티맥스코어 설립", emphasis: true },
+        ],
+      },
+      { year: 2003, events: [{ text: "영국 컴파스사 전략적 제휴" }] },
+      { year: 2002, events: [{ text: "프랑스 CGE&Y, 미국 Arthur D. Little 제휴" }] },
+      { year: 2001, events: [{ text: "정보산업협회 및 전경련 주관 '01년 e-Consulting 포럼 주최사 선정" }] },
+      { year: 2000, events: [{ text: "오픈타이드 코리아 설립 (구 오픈타이드 컨설팅사업부)", emphasis: true }] },
+    ],
+  },
+];
+
+const breadcrumb = ["회사정보", "연혁"];
+---
+
+<Layout title="에스코어 — 연혁" lang="kr">
+  <!-- HERO · IMAGE -->
+  <section class="relative bg-ink-800 overflow-hidden h-[360px]">
+    <svg class="absolute inset-0 w-full h-full opacity-30" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="historyHero" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#0ea5e9"/>
+          <stop offset="1" stop-color="#1e40af"/>
+        </linearGradient>
+      </defs>
+      <rect width="100" height="100" fill="url(#historyHero)"/>
+      <g stroke="#fff" stroke-width="0.08" fill="none" opacity="0.5">
+        <path d="M0 25 L100 30 M0 50 L100 50 M0 75 L100 70 M30 0 L25 100 M70 0 L75 100"/>
+      </g>
+    </svg>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-900/60 to-transparent"></div>
+    <div class="relative max-w-content mx-auto px-6 h-full flex flex-col justify-center text-white">
+      <nav class="text-xs text-white/60 mb-4">
+        {breadcrumb.map((crumb, i) => (
+          <>
+            <span>{crumb}</span>
+            {i < breadcrumb.length - 1 && <span class="mx-1.5">›</span>}
+          </>
+        ))}
+      </nav>
+      <h1 class="text-5xl font-extrabold mb-3">연혁</h1>
+      <p class="text-lg text-white/80">최고를 향한 에스코어의 도전과 혁신은 계속됩니다.</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-3">
+        <h2 class="text-3xl font-extrabold">연혁</h2>
+        <span class="text-base font-medium text-ink-400">History</span>
+      </div>
+      <p class="text-ink-500 mb-12">25년 동안의 도전과 혁신.</p>
+
+      <!-- Decade tab nav (anchors only — JS-free) -->
+      <nav class="flex gap-2 mb-12 flex-wrap text-sm sticky top-[68px] bg-white py-2 z-10 border-b border-slate-100">
+        {decades.map((d, i) => (
+          <a
+            href={`#${d.label}`}
+            class:list={[
+              "font-semibold px-4 py-1.5 rounded-full transition",
+              i === 0
+                ? "bg-brand text-white hover:bg-brand-dark"
+                : "bg-white border border-slate-200 text-ink-500 hover:border-brand hover:text-brand",
+            ]}
+          >
+            {d.label}
+          </a>
+        ))}
+      </nav>
+
+      {decades.map((decade) => (
+        <div id={decade.label} class="mb-16 scroll-mt-32">
+          <h3 class="text-2xl font-extrabold text-ink-900 mb-8 flex items-baseline gap-3">
+            {decade.label}
+            <span class="text-sm font-medium text-ink-400">— {decade.years.length} 항목</span>
+          </h3>
+          <div class="relative">
+            <!-- vertical line (sibling of ol, positioned via wrapper) -->
+            <div class="absolute left-[7px] top-2 bottom-2 w-0.5 bg-brand-soft" aria-hidden="true"></div>
+            <ol class="space-y-12">
+              {decade.years.map((y) => (
+                <li class="relative pl-10">
+                  <!-- year dot — covers line at the year position -->
+                  <span
+                    class:list={[
+                      "absolute top-2 rounded-full",
+                      y.current
+                        ? "left-[-1px] w-5 h-5 bg-brand border-4 border-white shadow-card-sm"
+                        : "left-[1px] w-3.5 h-3.5 bg-white border-2 border-brand",
+                    ]}
+                    aria-hidden="true"
+                  ></span>
+                  <div class="flex flex-wrap items-baseline gap-3 mb-3">
+                    <h4 class:list={["text-2xl", y.current ? "font-extrabold text-brand" : "font-bold text-ink-900"]}>
+                      {y.year}
+                    </h4>
+                    {y.current && <span class="text-xs text-ink-400 font-semibold uppercase tracking-wider">현재</span>}
+                  </div>
+                  <ul class="space-y-1.5 text-ink-700">
+                    {y.events.map((e) => (
+                      <li class="flex gap-2">
+                        <span class="text-brand mt-0.5 flex-none">▸</span>
+                        <span set:html={e.emphasis ? `<strong>${e.text}</strong>` : e.text}></span>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      ))}
+
+      <p class="mt-12 text-xs text-ink-400 italic">
+        * 2000~2014 일부 항목은 (구)오픈타이드 코리아의 연혁입니다.
+      </p>
+    </div>
+  </section>
+</Layout>

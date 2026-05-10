@@ -1,0 +1,61 @@
+---
+export interface Props {
+  lang?: "kr" | "en";
+}
+const { lang = "kr" } = Astro.props;
+
+// Navigation labels per language
+const navItems = lang === "kr"
+  ? [
+      { href: "/company/s-core", label: "회사소개" },
+      { href: "/management-consulting", label: "매니지먼트 컨설팅" },
+      { href: "/sw-technology-service", label: "SW 테크놀로지 서비스" },
+      { href: "/insight", label: "인사이트" },
+      { href: "/careers/career", label: "채용" },
+    ]
+  : [
+      { href: "/en/company/s-core", label: "Company" },
+      { href: "/en/management-consulting", label: "Management Consulting" },
+      { href: "/en/sw-technology-service", label: "SW Technology" },
+      { href: "/en/insight", label: "Insight" },
+      { href: "/en/careers/career", label: "Careers" },
+    ];
+
+const otherLangHref = lang === "kr" ? "/en/" : "/";
+---
+
+<header class="bg-white border-b border-slate-200/70 sticky top-0 z-40">
+  <div class="max-w-content mx-auto px-6 h-[60px] flex items-center justify-between">
+    <a href="/" class="flex items-center gap-1.5 text-2xl font-extrabold tracking-tight">
+      <span class="text-brand">S</span>
+      <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+      <span class="text-ink-900">Core</span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-7 text-[14.5px] font-semibold text-ink-900">
+      {navItems.map((item) => (
+        <a href={item.href} class="hover:text-brand transition-colors">{item.label}</a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-2 text-ink-900">
+      <a href={otherLangHref} class="p-2 hover:bg-slate-100 rounded transition" aria-label={lang === "kr" ? "English" : "한국어"}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+        </svg>
+      </a>
+      <button type="button" class="p-2 hover:bg-slate-100 rounded transition" aria-label="검색">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+      </button>
+      <button type="button" class="p-2 hover:bg-slate-100 rounded transition md:hidden" aria-label="메뉴">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>

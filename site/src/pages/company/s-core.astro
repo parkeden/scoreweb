@@ -1,0 +1,229 @@
+---
+import Layout from "../../layouts/Layout.astro";
+
+const breadcrumb = ["회사정보", "에스코어"];
+
+const keywords = [
+  "디지털 경쟁력",
+  "디지털 경제",
+  "디지털혁신 강자",
+  "디지털 기반 비즈니스 혁신 전문",
+  "AX 혁신 전문",
+];
+
+const metrics = [
+  { value: "2007", unit: "년", label: "설립", note: "티맥스코어 · 2011년 사명 변경" },
+  { value: "131", unit: "억원", label: "자본금" },
+  { value: "1,090", unit: "억원", label: "매출 (2025)", note: "2022년 첫 1,000억 돌파" },
+  { value: "404", unit: "명", label: "임직원", note: "컨설턴트·엔지니어 중심" },
+];
+
+const consultingServices = [
+  {
+    title: "디지털 혁신 컨설팅",
+    body: "비즈니스 경쟁력 향상과 고객경험의 혁신을 위한 디지털 전환(Transformation) 컨설팅 서비스",
+    href: "/management-consulting/digital-process-optimization",
+  },
+  {
+    title: "데이터 컨설팅",
+    body: "기업 운영 전반의 데이터 관리체계 수립 및 솔루션 컨설팅 서비스",
+    href: "/management-consulting/data-consulting",
+  },
+  {
+    title: "디지털마케팅 컨설팅",
+    body: "End-to-End 디지털마케팅 컨설팅 및 마케팅 운영 최적화 서비스",
+    href: "/management-consulting/digital-marketing-consulting",
+  },
+];
+
+const techServices = [
+  {
+    title: "클라우드 플랫폼",
+    body: "하이브리드·멀티 클라우드 운영 및 클라우드 매니지먼트 플랫폼 제공. SCP V2, On-Premise IaaS·PaaS 구축.",
+    href: "/sw-technology-service/cloud-platform",
+  },
+  {
+    title: "개발 플랫폼",
+    body: "Internal Developer Platform, CafeNote 웹 에디터, DeepScan 코드 품질 분석 솔루션.",
+    href: "/sw-technology-service/dev-platform",
+  },
+  {
+    title: "데이터 플랫폼",
+    body: "마이데이터 플랫폼 iMDP™, 월 8억건 메시징 및 CDC 시스템.",
+    href: "/sw-technology-service/data-platform",
+  },
+  {
+    title: "오픈소스 SW",
+    body: "RHEL/Rocky, EDB/MySQL/MariaDB, JBoss/Tomcat, OpenShift/Kubernetes 등 엔터프라이즈 기술 지원.",
+    href: "/sw-technology-service/open-source-offering",
+  },
+];
+
+const customers = [
+  "삼성전자",
+  "삼성물산",
+  "삼성SDI",
+  "삼성전기",
+  "삼성병원",
+  "호텔신라",
+  "삼성중공업",
+  "삼성SDS",
+];
+---
+
+<Layout title="에스코어 — 회사 개요" lang="kr">
+  <!-- HERO · IMAGE variant -->
+  <section class="relative bg-ink-800 overflow-hidden h-[360px]">
+    <!-- placeholder gradient (Phase 2.5: replace with real photographic asset) -->
+    <svg class="absolute inset-0 w-full h-full opacity-30" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#3b82f6"/>
+          <stop offset="1" stop-color="#0ea5e9"/>
+        </linearGradient>
+      </defs>
+      <rect width="100" height="100" fill="url(#heroGrad)"/>
+      <g stroke="#fff" stroke-width="0.1" fill="none" opacity="0.4">
+        <path d="M0 30 L100 35 M0 50 L100 45 M0 70 L100 75"/>
+      </g>
+    </svg>
+    <div class="absolute inset-0 bg-gradient-to-r from-ink-950/90 via-ink-900/60 to-transparent"></div>
+    <div class="relative max-w-content mx-auto px-6 h-full flex flex-col justify-center text-white">
+      <nav class="text-xs text-white/60 mb-4">
+        {breadcrumb.map((crumb, i) => (
+          <>
+            <span>{crumb}</span>
+            {i < breadcrumb.length - 1 && <span class="mx-1.5">›</span>}
+          </>
+        ))}
+      </nav>
+      <h1 class="text-5xl font-extrabold mb-3">에스코어</h1>
+      <p class="text-lg text-white/80">디지털 혁신을 리드하는 당신의 디지털 파트너, 에스코어입니다.</p>
+    </div>
+  </section>
+
+  <!-- 회사 개요 (SidebarLabelSection) -->
+  <section class="py-20 bg-paper-alt border-b border-slate-100">
+    <div class="max-w-content mx-auto px-6 grid md:grid-cols-[200px_1fr] gap-10 items-start">
+      <h2 class="text-2xl font-extrabold text-brand">회사 개요</h2>
+      <div>
+        <p class="text-xl font-bold text-ink-900 leading-relaxed mb-5">
+          디지털 경쟁력을 위한 프로페셔널 컨설팅 및 SW 솔루션 서비스 제공 전문기업
+        </p>
+        <p class="text-ink-500 leading-[1.85] mb-4">
+          에스코어는 빠르게 변화하는 디지털 혁신 시대에 맞춰 새로운 비즈니스 기회와 지속 가능한 미래 가치를 창조하기 위해 함께 도전하고 성장하는 <strong class="text-ink-900">Digitalization(Digital Transformation) 전문 기업</strong>입니다.
+        </p>
+        <p class="text-ink-500 leading-[1.85]">
+          에스코어의 차별화된 전문 컨설팅과 맞춤형 소프트웨어 솔루션 서비스는 기업의 사업 모델을 최적화하고 디지털 경쟁력을 높여 비즈니스 성과를 극대화합니다. 고객의 미래를 조망하는 전략가이자 변화를 구현하는 실행가인 에스코어의 전문가들은 더 나은 세상을 구현하기 위한 모든 책임을 다하기 위해 끊임없이 노력하고 있습니다.
+        </p>
+        <div class="flex flex-wrap gap-x-5 gap-y-2 mt-6">
+          {keywords.map((kw) => (
+            <span class="text-sm text-ink-500"><span class="text-brand font-bold">#</span> {kw}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 주요 지표 (MetricCard 4-up) -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-10">
+        <h2 class="text-3xl font-extrabold">주요 지표</h2>
+        <span class="text-base font-medium text-ink-400">Key Metrics</span>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+        {metrics.map((m, i) => (
+          <div class="border border-slate-200 rounded-xl p-6 hover:border-brand transition">
+            <svg width="28" height="28" class="text-brand mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              {i === 0 && <><path d="m4 14 5-9 5 9M9 5v14M5 14h8M14 14h6M17 14v6"/></>}
+              {i === 1 && <><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/></>}
+              {i === 2 && <><path d="M3 17 9 11l4 4 8-8"/><path d="M14 7h7v7"/></>}
+              {i === 3 && <><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></>}
+            </svg>
+            <div class="text-3xl font-extrabold tracking-tight">
+              {m.value}<span class="text-base font-bold text-ink-400 ml-1">{m.unit}</span>
+            </div>
+            <div class="text-sm font-semibold text-ink-500 mt-1">{m.label}</div>
+            {m.note && <div class="text-xs text-ink-400 mt-2 leading-relaxed">{m.note}</div>}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 사업 영역 (SidebarLabel + Service grids) -->
+  <section class="py-20 bg-paper-alt border-y border-slate-100">
+    <div class="max-w-content mx-auto px-6">
+      <div class="grid md:grid-cols-[200px_1fr] gap-10 items-start mb-14">
+        <h2 class="text-2xl font-extrabold text-brand">사업 영역</h2>
+        <p class="text-ink-500 leading-[1.85]">
+          삼성 인하우스 IT 컨설팅 및 소프트웨어 기술 서비스 제공 전문 기업으로서, 약 20년간 삼성 관계사의 디지털 혁신 프로젝트를 수행하며 쌓아온 전문 역량과 성공 경험을 바탕으로 <strong class="text-ink-900">매니지먼트 컨설팅</strong>과 <strong class="text-ink-900">소프트웨어 테크놀로지 서비스</strong>를 제공합니다.
+        </p>
+      </div>
+
+      <!-- 매니지먼트 컨설팅 -->
+      <div class="mb-14">
+        <div class="flex items-baseline gap-3 mb-6">
+          <h3 class="text-2xl font-extrabold">매니지먼트 컨설팅</h3>
+          <span class="text-sm font-medium text-ink-400">Management Consulting</span>
+        </div>
+        <p class="text-ink-500 leading-relaxed mb-6">다양한 산업군과 밸류 체인 전반에 걸쳐 기업의 디지털 혁신 기회를 발굴하고 이행 전략을 수립합니다.</p>
+        <div class="grid md:grid-cols-3 gap-4">
+          {consultingServices.map((s) => (
+            <a href={s.href} class="bg-white border border-slate-200 rounded-xl p-6 hover:border-brand hover:shadow-card transition group block">
+              <h4 class="text-lg font-bold mb-2 group-hover:text-brand transition-colors">{s.title}</h4>
+              <p class="text-sm text-ink-500 leading-relaxed mb-4">{s.body}</p>
+              <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand">자세히 보기
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <!-- 소프트웨어 테크놀로지 서비스 -->
+      <div>
+        <div class="flex items-baseline gap-3 mb-6">
+          <h3 class="text-2xl font-extrabold">소프트웨어 테크놀로지 서비스</h3>
+          <span class="text-sm font-medium text-ink-400">SW Technology Service</span>
+        </div>
+        <p class="text-ink-500 leading-relaxed mb-6">디지털 혁신을 실현하는 IT 플랫폼과 엔터프라이즈 솔루션 및 기술 지원 서비스를 제공합니다.</p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+          {techServices.map((s) => (
+            <a href={s.href} class="bg-white border border-slate-200 rounded-xl p-6 hover:border-brand hover:shadow-card transition group block">
+              <h4 class="text-lg font-bold mb-2 group-hover:text-brand transition-colors">{s.title}</h4>
+              <p class="text-sm text-ink-500 leading-relaxed mb-4">{s.body}</p>
+              <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand">자세히 보기
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 주요 고객사 -->
+  <section class="py-20 bg-white">
+    <div class="max-w-content mx-auto px-6">
+      <div class="flex items-baseline gap-3 mb-3">
+        <h2 class="text-3xl font-extrabold">주요 고객사</h2>
+        <span class="text-base font-medium text-ink-400">Key Customers</span>
+      </div>
+      <p class="text-ink-500 leading-relaxed mb-10">삼성 관계사 — 검증된 컨설팅 및 SW 기술 역량의 토대.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {customers.map((c) => (
+          <div class="border border-slate-200 rounded-xl p-5 flex items-center justify-center font-bold text-ink-700 hover:border-brand transition aspect-[2/1]">
+            {c}
+          </div>
+        ))}
+      </div>
+
+      <blockquote class="mt-10 border-l-4 border-brand pl-5 italic text-lg text-ink-700 max-w-2xl">
+        “삼성 관계사로부터 검증받은 컨설팅 및 SW기술 역량”
+      </blockquote>
+    </div>
+  </section>
+</Layout>
